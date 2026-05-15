@@ -1,0 +1,8 @@
+{
+  "name": "DriveFlow Academy",
+  "description": "A modern, high-tech driving school platform featuring AI-powered traffic rule assistance, course management, and seamless instructor booking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
